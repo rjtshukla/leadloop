@@ -1,5 +1,7 @@
 # LeadLoop — user guide
 
+**Live app:** https://rjtshukla.github.io/leadloop
+
 LeadLoop is a simple lead and follow-up manager for small businesses. It runs entirely in a web browser: no installation, no paid services, no internet needed after the first load.
 
 ---
